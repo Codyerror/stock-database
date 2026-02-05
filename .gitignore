@@ -1,0 +1,22 @@
+# 忽略数据库文件
+stock_data.db
+
+# 忽略 Python 编译文件
+__pycache__/
+*.py[cod]
+
+# 忽略环境文件
+.env
+venv/
+env/
+
+# 忽略编辑器文件
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 忽略系统文件
+Thumbs.db
+.DS_Store
