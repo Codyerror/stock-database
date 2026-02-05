@@ -1,1 +1,5 @@
 *.db filter=lfs diff=lfs merge=lfs -text
+stock_data.z02 filter=lfs diff=lfs merge=lfs -text
+stock_data.z03 filter=lfs diff=lfs merge=lfs -text
+*stock_data.zip filter=lfs diff=lfs merge=lfs -text
+stock_data.z01 filter=lfs diff=lfs merge=lfs -text
